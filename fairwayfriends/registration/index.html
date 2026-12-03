@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fairway Friends Spring 2027 Registration</title>
+  <meta name="description" content="Get on the list for the Spring 2027 Fairway Friends disc golf league.">
+  <meta name="theme-color" content="#0b1120">
+
+  <!-- Link preview (WhatsApp, iMessage, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fairway Friends Spring 2027 Registration">
+  <meta property="og:description" content="Pre-registration is open for the spring league. Sign up now for a bonus disc lottery entry.">
+  <meta property="og:url" content="https://discgolf.simplifiedworkflows.com/fairwayfriends/registration/">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥏</text></svg>">
+
+  <style>
+    html, body { margin: 0; height: 100%; background: #0b1120; overflow: hidden; }
+    body { display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
+    .sponsor {
+      flex: none; padding: 6px 16px; padding-top: max(6px, env(safe-area-inset-top));
+      text-align: center; font: 500 11px/1.4 system-ui, -apple-system, 'Segoe UI', sans-serif;
+      color: #94a3b8; background: #0f172a; border-bottom: 1px solid #1e293b;
+    }
+    .sponsor a { color: #34d399; font-weight: 700; text-decoration: none; }
+    .sponsor a:hover { color: #6ee7b7; }
+    iframe { display: block; border: 0; width: 100%; flex: 1; min-height: 0; }
+  </style>
+</head>
+<body>
+  <div class="sponsor">Sponsored by <a href="https://simplifiedworkflows.com" target="_blank" rel="noopener">Simplified Workflows</a></div>
+  <iframe id="app"
+    src="https://script.google.com/macros/s/AKfycbwbXRMgn-9SuHl9Y5ltGvUKgC3zoUzSS6xRfKZuqPHU7oIlHLeg_b21JLacbX8GmKer/exec?page=registration"
+    title="Fairway Friends Spring 2027 Registration"
+    allow="clipboard-write"></iframe>
+  <script>
+    // Pass an invite link's ?ref=<UDisc username> through to the form
+    (function () {
+      var ref = new URLSearchParams(location.search).get('ref');
+      if (ref && /^@?[A-Za-z0-9._-]{2,40}$/.test(ref)) {
+        var f = document.getElementById('app');
+        f.src = f.src + '&ref=' + encodeURIComponent(ref.replace(/^@/, ''));
+      }
+    })();
+  </script>
+</body>
+</html>
